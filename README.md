@@ -27,7 +27,7 @@
 
 **Senior Backend Engineer | Systems Architect | Engineering Leader**
 
-With 6+ years of hands-on backend experience, I design and scale distributed systems that serve hundreds of thousands of users. Currently at **[BJIT Limited](https://bjitgroup.com)**, where I architect enterprise-scale solutions and lead engineering teams toward sustainable, production-grade systems.
+With 7+ years of hands-on backend experience, I design and scale distributed systems that serve hundreds of thousands of users. Currently at **[BJIT Limited](https://bjitgroup.com)**, where I architect enterprise-scale solutions and lead engineering teams toward sustainable, production-grade systems.
 
 I believe in **reducing complexity, not adding it**. My approach: strong fundamentals, clean code, and architecture that aligns with business reality.
 
@@ -197,7 +197,7 @@ I believe in **reducing complexity, not adding it**. My approach: strong fundame
 | ------------------------------ | ---------------------------------- |
 | **Best Performer of the Year** | BJIT Limited (2023)                |
 | **Star Employee Scheme**       | Bit Mascot (Pvt.) Ltd              |
-| **Experience**                 | 6+ years backend engineering       |
+| **Experience**                 | 7+ years backend engineering       |
 | **Team Leadership**            | Led teams of 4-15+ engineers       |
 | **Open-Source Impact**         | 2 NuGet packages, 2,500+ downloads |
 | **Systems Scaling**            | 500K+ users, 10,000+ requests/min  |
