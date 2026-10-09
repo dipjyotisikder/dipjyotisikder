@@ -377,9 +377,6 @@ I believe in **reducing complexity, not adding it**. My approach: strong fundame
   <a href="mailto:dipjyotisikder@gmail.com">
     <img alt="Email" src="https://img.shields.io/badge/Email-dipjyotisikder%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="tel:+8801676501078">
-    <img alt="Phone" src="https://img.shields.io/badge/Phone-%2B880%201676501078-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  </a>
   <a href="https://www.linkedin.com/in/dipjyotisikder">
     <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Profile-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
