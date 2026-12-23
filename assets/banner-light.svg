@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Dipjyoti Sikder. Make better .NET architecture decisions.">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#51ceb7"/><stop offset="1" stop-color="#006d87"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="298" rx="18" fill="#f8fafb" stroke="#dfe5ea" stroke-width="2"/>
+  <g font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <text x="64" y="72" font-size="26" font-weight="600" fill="#0f766e">Dipjyoti Sikder</text>
+    <text x="61" y="148" font-size="64" font-weight="700" letter-spacing="-2" fill="#11151c"><tspan fill="#5b6472">Make better</tspan> .NET</text>
+    <text x="61" y="216" font-size="64" font-weight="700" letter-spacing="-2" fill="#11151c">architecture decisions.</text>
+    <text x="64" y="262" font-size="22" fill="#5b6472">Learn why a design works, not just how to code it.</text>
+  </g>
+  <path transform="translate(934 65) scale(17)" fill="url(#g)" d="M0 2H2V8H0Z M3 0H10V2H12V8H10V10H3V7H8V3H3Z"/>
+</svg>
