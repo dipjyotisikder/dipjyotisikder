@@ -42,4 +42,4 @@ One practical .NET lesson a week, with real code and the pros and cons.
 - **Water supply platform for 500K+ residents**: led the backend team and cut database load by 60%
 - **Best Performer of the Year 2023** at BJIT
 
-[LinkedIn](https://www.linkedin.com/in/dipjyotisikder) · [YouTube](https://www.youtube.com/@dipjyotiscode) · [X](https://x.com/dipjyotisikder) · [hello@dipjyotisikder.com](mailto:hello@dipjyotisikder.com)
+[LinkedIn](https://www.linkedin.com/in/dipjyotisikder) · [YouTube](https://www.youtube.com/@dipjyoticodes) · [X](https://x.com/dipjyotisikder) · [hello@dipjyotisikder.com](mailto:hello@dipjyotisikder.com)
