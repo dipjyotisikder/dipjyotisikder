@@ -13,7 +13,7 @@ I'm a **Principal Software Engineer at BJIT** with 8 years of building and runni
   <tr>
     <td align="center" width="300"><b>5,000</b><br><sub>newsletter subscribers</sub></td>
     <td align="center" width="300"><b>9.5k</b><br><sub>LinkedIn followers</sub></td>
-    <td align="center" width="300"><b>40+</b><br><sub>articles</sub></td>
+    <td align="center" width="300"><b>40+</b><br><sub>blog posts</sub></td>
     <td align="center" width="300"><b><!-- downloads:start -->4,900+<!-- downloads:end --></b><br><sub>NuGet downloads</sub></td>
   </tr>
 </table>
