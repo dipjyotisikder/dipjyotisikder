@@ -14,7 +14,7 @@ I'm a **Principal Software Engineer at BJIT** with 8 years of building and runni
     <td align="center" width="300"><b>5,000</b><br><sub>newsletter subscribers</sub></td>
     <td align="center" width="300"><b>9.5k</b><br><sub>LinkedIn followers</sub></td>
     <td align="center" width="300"><b>40+</b><br><sub>blog posts</sub></td>
-    <td align="center" width="300"><b><!-- downloads:start -->4,900+<!-- downloads:end --></b><br><sub>NuGet downloads</sub></td>
+    <td align="center" width="300"><b><!-- downloads:start -->5,000+<!-- downloads:end --></b><br><sub>NuGet downloads</sub></td>
   </tr>
 </table>
 
@@ -25,9 +25,9 @@ One practical .NET lesson a week, with real code and the pros and cons.
 ### Latest lessons
 
 <!-- posts:start -->
+- [FullJoin in .NET 11: Find What's Missing on Both Sides](https://dipjyotisikder.com/blog/dotnet-11-fulljoin-linq) · 28 Dec 2026
 - [SignalR in .NET: Build Real-Time Updates Step by Step](https://dipjyotisikder.com/blog/signalr-dotnet-real-time-updates) · 21 Dec 2026
 - [Why an EF Core Query Is Slow Only for Your Biggest Tenant](https://dipjyotisikder.com/blog/ef-core-query-slow-biggest-tenant) · 7 Dec 2026
-- [How to Build an EF Core Audit Trail With Interceptors](https://dipjyotisikder.com/blog/ef-core-interceptors-audit-trail) · 30 Nov 2026
 <!-- posts:end -->
 
 ### Free for .NET engineers
